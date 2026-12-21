@@ -8,7 +8,7 @@ function useIt(id) {
   return { id: 'use', title: 'Use this system', note: 'Add it to a project, load the styles once, then ask your agent for UI as usual.', layout: 'rows',
     items: [
       step('install', 'Install', 'Adds the styles, the checker, and the instructions and hooks for Claude Code and Codex. Your own files are kept.',
-        `<p>Run this in the Designery folder, with the path to your project:</p>${code(`node designery.mjs init ${id} ../my-app`)}<p>If you downloaded an edited system, use the path to that file instead of <strong>${id}</strong>. Run it again at any time to update or switch systems.</p>`),
+        `<p>Run this in your copy of <a href="https://github.com/ericjames/designery">Designery</a>, with the path to your project:</p>${code(`node designery.mjs init ${id} ../my-app`)}<p>If you downloaded an edited system, use the path to that file instead of <strong>${id}</strong>. Run it again at any time to update or switch systems.</p>`),
       step('styles', 'Load the styles', 'Or ask your agent to do this. The instructions it just got explain how.',
         `<p>With Tailwind v4, in your main stylesheet. Adjust the path to where <strong>designery/</strong> is:</p>${code('@import "tailwindcss";\n@import "../designery/tailwind.css";')}<p>Without Tailwind:</p>${code('<link rel="stylesheet" href="designery/theme.css">')}<p>Either way, set the base font and colors:</p>${code('<body class="ds">')}<p><strong>Existing Tailwind project?</strong> This removes Tailwind’s defaults, so classes such as text-blue-500 stop working. Run the check below first to see what would change.</p>`),
       step('agent', 'Start your agent', 'Open a new session so it picks up the instructions.',

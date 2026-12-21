@@ -67,7 +67,7 @@ ${homeCss}</style>
 <body>
 <aside class="e-side"><a class="e-home" href="${home}" aria-current="page">${wordmark({ stroke: 0.9, radius: 0 }, 'Designery, all systems')}</a><nav class="e-nav" aria-label="Design systems"><ul>${systems.map(({ id, system, href }) => `<li><a href="${esc(href)}"><i style="background:${resolve(system, system.tokens.color.accent.$value)}"></i>${esc(system.name)}</a></li>`).join('')}</ul></nav>${live ? form : ''}</aside>
 <div class="p-canvas">
-<header class="h-top"><h1>Design systems that AI coding agents have to follow.</h1></header>
+<header class="h-top"><h1>Design systems that AI coding agents have to follow.</h1>${live ? '' : '<p><a href="https://github.com/ericjames/designery">Get Designery on GitHub</a></p>'}</header>
 <main class="h-systems">
 ${systems.map(column).join('\n')}
 </main>

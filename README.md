@@ -1,6 +1,6 @@
 <h1><img src=".github/wordmark.png" alt="Designery"></h1>
 
-**Design systems that AI coding agents have to follow.**
+**Design systems that AI coding agents have to follow.** [See the live demo](https://ericjames.github.io/designery/)
 
 Ask Claude Code or Codex for a page and it will happily pick its own colors, its own font sizes and maybe a gradient you never wanted. Designery gives your agent a design system, then checks its work. If the agent uses a value that isn't in your system, it gets told so on the spot, often with the token to use instead, so it can fix the page before handing it over.
 

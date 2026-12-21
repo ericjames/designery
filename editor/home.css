@@ -4,6 +4,9 @@ body { background: #fff; color: #16181a; font-family: var(--tool); }
 .e-home + .e-nav { margin-top: 20px; }
 .h-top { padding: 32px 32px 72px; }
 .h-top h1 { max-width: 16em; margin: 0; font-size: clamp(28px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
+.h-top p { margin: 24px 0 0; font-size: 18px; line-height: 28px; }
+.h-top a { color: inherit; text-underline-offset: 4px; }
+.h-top :focus-visible { outline: 2px solid #16181a; outline-offset: 2px; }
 .h-systems { display: grid; }
 .h-system { display: grid; grid-row: span 4; grid-template-rows: subgrid; min-width: 0; }
 .h-system > * { min-width: 0; padding-inline: 32px; }
