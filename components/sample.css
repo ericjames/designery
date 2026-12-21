@@ -1,0 +1,21 @@
+/* Layout of the sample page. Tokens only, like the components. */
+.s-page { border: var(--line-edge); border-radius: var(--radius-surface); padding: var(--spacing-4); display: grid; gap: var(--spacing-8); }
+.s-page > *, .s-body > * { min-width: 0; }
+.s-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--spacing-2) var(--spacing-6); }
+.s-top nav { display: flex; flex-wrap: wrap; gap: var(--spacing-2) var(--spacing-6); }
+.s-top a { text-decoration: none; }
+.s-top a:hover, .s-top a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.s-head { display: grid; gap: var(--spacing-3); padding-top: var(--spacing-4); border-top: var(--line-bar); }
+.s-head p { max-width: var(--container-measure); }
+.s-body { display: grid; gap: var(--spacing-12); align-items: start; }
+.s-form { display: grid; gap: var(--spacing-4); padding-top: var(--spacing-3); border-top: var(--line-rule); }
+.s-actions { display: flex; flex-wrap: wrap; gap: var(--spacing-2); }
+
+@container (min-width: {breakpoint.md}) {
+  .s-page { padding: var(--spacing-8); }
+  .s-body { grid-template-columns: 2fr 1fr; }
+}
+@container not (min-width: {breakpoint.md}) {
+  .s-page .ds-table :is(th, td) { padding-right: var(--spacing-3); white-space: normal; }
+  .s-page .ds-table :is(th, td):last-child { padding-right: 0; }
+}

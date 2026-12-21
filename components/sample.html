@@ -1,0 +1,32 @@
+<div class="s-page">
+  <header class="s-top">
+    <strong>Haller Bakery</strong>
+    <nav aria-label="Sample"><a href="#sample" aria-current="page">Deliveries</a><a href="#sample">Customers</a><a href="#sample">Invoices</a></nav>
+  </header>
+  <div class="s-head">
+    <h3 class="ds-type-headline">Tuesday’s deliveries</h3>
+    <p class="ds-type-lead">Five orders, 499 loaves. One can’t leave until it has an address.</p>
+  </div>
+  <div class="s-body">
+    <div class="ds-scroll" tabindex="0" role="region" aria-label="Deliveries table">
+      <table class="ds-table">
+        <thead><tr><th>Leaves</th><th>Customer</th><th class="ds-num">Loaves</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>05:40</td><td>Café Linde</td><td class="ds-num">48</td><td><span class="ds-tag ds-tag--ok">Delivered</span></td></tr>
+          <tr><td>06:10</td><td>Hotel Adler</td><td class="ds-num">120</td><td><span class="ds-tag">On the road</span></td></tr>
+          <tr><td>06:30</td><td>Seefeld School</td><td class="ds-num">85</td><td><span class="ds-tag ds-tag--accent">Leaves next</span></td></tr>
+          <tr><td>07:15</td><td>Markt am Platz</td><td class="ds-num">210</td><td><span class="ds-tag">Baking</span></td></tr>
+          <tr><td>07:45</td><td>Bistro Nord</td><td class="ds-num">36</td><td><span class="ds-tag ds-tag--danger">Needs address</span></td></tr>
+        </tbody>
+        <tfoot><tr><td>Total</td><td></td><td class="ds-num">499</td><td></td></tr></tfoot>
+      </table>
+    </div>
+    <form class="s-form" onsubmit="return false">
+      <h4 class="ds-type-title">Add the address</h4>
+      <p class="ds-muted">Bistro Nord, 36 loaves, leaves 07:45</p>
+      <div class="ds-field"><label for="s-street">Street and number</label><input class="ds-input" id="s-street" autocomplete="off"></div>
+      <div class="ds-field"><label for="s-town">Postcode and town</label><input class="ds-input" id="s-town" autocomplete="off"></div>
+      <div class="s-actions"><button class="ds-btn ds-btn--primary">Save address</button><button class="ds-btn">Call customer</button></div>
+    </form>
+  </div>
+</div>

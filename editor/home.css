@@ -1,0 +1,40 @@
+/* The homepage frame. Everything inside a system's column is styled by that system. */
+* { box-sizing: border-box; }
+body { background: #fff; color: #16181a; font-family: var(--tool); }
+.e-home + .e-nav { margin-top: 20px; }
+.h-top { padding: 32px 32px 72px; }
+.h-top h1 { max-width: 16em; margin: 0; font-size: clamp(28px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
+.h-systems { display: grid; }
+.h-system { display: grid; grid-row: span 4; grid-template-rows: subgrid; min-width: 0; }
+.h-system > * { min-width: 0; padding-inline: 32px; }
+.h-cover { display: flex; flex-direction: column; justify-content: space-between; gap: 96px; padding-block: 32px; background: var(--color-accent); color: var(--color-on-accent); }
+.h-cover h2 { padding-top: 24px; border-top: var(--line-bar); border-color: currentColor; overflow-wrap: anywhere; }
+.h-cover p { max-width: 32em; }
+.h-actions { display: flex; flex-wrap: wrap; align-content: start; gap: 8px; padding-block: 24px 48px; }
+.h-sample { container-type: inline-size; padding-bottom: 48px; }
+.h-sample .s-page { padding: 0; border: 0; border-radius: 0; }
+.h-sample .s-body { grid-template-columns: minmax(0, 1fr); }
+.h-sample .s-form { display: none; }
+.h-colors { display: flex; height: 64px; padding: 0; }
+.h-colors i { flex: 1; }
+
+/* Every slice holds the whole word, and covers the one before it from its left edge on. */
+.h-mark { position: relative; overflow: hidden; touch-action: pan-y; }
+.h-slice { padding: 5vw 32px; background: var(--color-accent); color: var(--color-on-accent); clip-path: inset(0 0 0 calc(var(--from) * 100%)); transition: --from 160ms ease-out; }
+.h-slice + .h-slice { position: absolute; inset: 0; }
+.h-slice svg { display: block; width: 100%; }
+@property --from { syntax: "<number>"; inherits: true; initial-value: 0; }
+
+@media (min-width: 1100px) {
+  .h-systems { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .h-system:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 899px) {
+  .e-home + .e-nav { margin-top: 0; }
+  .h-top { padding: 24px 16px 48px; }
+  .h-system > * { padding-inline: 16px; }
+  .h-colors { padding: 0; }
+  .h-cover { gap: 56px; }
+  .h-slice { padding: 9vw 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .h-slice { transition: none; } }

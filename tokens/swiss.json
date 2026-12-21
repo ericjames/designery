@@ -1,0 +1,90 @@
+{
+  "name": "Swiss",
+  "version": "0.1.0",
+  "description": "One typeface, two weights, four lines and one signal color. Structure comes from type and rules, never from shadows or rounded boxes.",
+  "tokens": {
+    "color": {
+      "$type": "color",
+      "surface":   { "$value": "#FFFFFF", "$description": "Page and card background" },
+      "sunken":    { "$value": "#F1F3F3", "$description": "Code and disabled controls" },
+      "ink":       { "$value": "#111314", "$description": "Text and strong lines" },
+      "muted":     { "$value": "#5A6164", "$description": "Secondary text" },
+      "line":      { "$value": "#C6CBCD", "$description": "Hairlines only" },
+      "action":    { "$value": "#111314", "$description": "Primary button fill" },
+      "on-action": { "$value": "#FFFFFF", "$description": "Text on action" },
+      "accent":    { "$value": "#FFD60A", "$description": "Marks the one thing to notice. A fill, never text" },
+      "on-accent": { "$value": "#111314", "$description": "Text on accent" },
+      "danger":    { "$value": "#C4201A", "$description": "Errors and blocked items" },
+      "ok":        { "$value": "#448361", "$description": "Finished items" }
+    },
+    "font": {
+      "$type": "fontFamily",
+      "sans": { "$value": ["Helvetica Neue", "Helvetica", "Arial", "sans-serif"] }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "bold":    { "$value": 700 }
+    },
+    "text": {
+      "$type": "typography",
+      "display":  { "$value": { "fontFamily": "{font.sans}", "fontSize": "80px", "lineHeight": "76px", "fontWeight": "{weight.bold}", "letterSpacing": "-0.045em" }, "$description": "Covers and landing pages" },
+      "headline": { "$value": { "fontFamily": "{font.sans}", "fontSize": "44px", "lineHeight": "44px", "fontWeight": "{weight.bold}", "letterSpacing": "-0.03em" }, "$description": "Page name, once per page" },
+      "title":    { "$value": { "fontFamily": "{font.sans}", "fontSize": "24px", "lineHeight": "28px", "fontWeight": "{weight.bold}", "letterSpacing": "-0.015em" }, "$description": "Sections and cards" },
+      "lead":     { "$value": { "fontFamily": "{font.sans}", "fontSize": "20px", "lineHeight": "28px", "fontWeight": "{weight.regular}", "letterSpacing": "-0.005em" }, "$description": "One opening paragraph" },
+      "body":     { "$value": { "fontFamily": "{font.sans}", "fontSize": "16px", "lineHeight": "24px", "fontWeight": "{weight.regular}", "letterSpacing": "0em" }, "$description": "Everything else" },
+      "small":    { "$value": { "fontFamily": "{font.sans}", "fontSize": "14px", "lineHeight": "20px", "fontWeight": "{weight.regular}", "letterSpacing": "0em" }, "$description": "Labels, table heads, hints" }
+    },
+    "line": {
+      "$type": "border",
+      "hair": { "$value": { "width": "1px", "style": "solid", "color": "{color.line}" }, "$description": "Between rows of the same kind" },
+      "edge": { "$value": { "width": "1px", "style": "solid", "color": "{color.ink}" }, "$description": "Around controls and cards" },
+      "rule": { "$value": { "width": "2px", "style": "solid", "color": "{color.ink}" }, "$description": "Above a section or table" },
+      "bar":  { "$value": { "width": "8px", "style": "solid", "color": "{color.ink}" }, "$description": "Above the page name, once per page" }
+    },
+    "spacing": {
+      "$type": "dimension",
+      "1":  { "$value": "4px" },
+      "2":  { "$value": "8px" },
+      "3":  { "$value": "12px" },
+      "4":  { "$value": "16px" },
+      "6":  { "$value": "24px" },
+      "8":  { "$value": "32px" },
+      "12": { "$value": "48px" },
+      "16": { "$value": "64px" },
+      "24": { "$value": "96px" }
+    },
+    "radius": {
+      "$type": "dimension",
+      "control": { "$value": "0px", "$description": "Buttons, inputs, tags" },
+      "surface": { "$value": "0px", "$description": "Cards and panels" }
+    },
+    "container": {
+      "$type": "dimension",
+      "page":    { "$value": "1200px" },
+      "measure": { "$value": "600px" }
+    },
+    "breakpoint": {
+      "$type": "dimension",
+      "md": { "$value": "768px" }
+    }
+  },
+  "contrast": [
+    ["ink", "surface"],
+    ["ink", "sunken"],
+    ["muted", "surface"],
+    ["danger", "surface"],
+    ["ok", "surface"],
+    ["on-action", "action"],
+    ["on-accent", "accent"]
+  ],
+  "rules": [
+    { "id": "one-primary",    "rule": "Use one primary button per view. Every other button is secondary." },
+    { "id": "one-accent",     "rule": "Use the accent on one thing per view, always as a fill behind text." },
+    { "id": "lines-not-boxes", "rule": "Separate content with a line before reaching for a card. Never nest cards." },
+    { "id": "no-shadow",      "rule": "No shadows, gradients or blur." },
+    { "id": "two-weights",    "rule": "Use regular and bold only. Show hierarchy with size, not extra weights." },
+    { "id": "align-left",     "rule": "Align text left and numbers right. Never center a paragraph." },
+    { "id": "label-fields",   "rule": "Every field has a visible label. A placeholder is not a label." }
+  ]
+}

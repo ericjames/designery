@@ -1,0 +1,26 @@
+<!-- @component Buttons | Primary once per view. Secondary for everything else. -->
+<button class="ds-btn ds-btn--primary">Save order</button>
+<button class="ds-btn">Duplicate</button>
+<button class="ds-btn" disabled>Print label</button>
+<!-- @component Fields | Label above, hint below. An error replaces the hint and says how to fix it. -->
+<div class="ds-field">
+  <label for="customer">Customer</label>
+  <input class="ds-input" id="customer" value="Hotel Adler">
+  <span class="ds-hint">As it appears on the invoice</span>
+</div>
+<div class="ds-field">
+  <label for="leaves">Leaves at</label>
+  <input class="ds-input" id="leaves" value="25:10" aria-invalid="true" aria-describedby="leaves-hint">
+  <span class="ds-hint" id="leaves-hint">Enter a time between 00:00 and 23:59</span>
+</div>
+<!-- @component Tags | Plain text for normal states. Only the accent tag gets a fill. -->
+<span class="ds-tag">Baking</span>
+<span class="ds-tag ds-tag--ok">Delivered</span>
+<span class="ds-tag ds-tag--danger">Needs address</span>
+<span class="ds-tag ds-tag--accent">Leaves next</span>
+<!-- @component Card | For one self-contained item. Lists and sections use lines instead. -->
+<article class="ds-card">
+  <h3 class="ds-type-title">Seefeld School</h3>
+  <p>85 loaves every school day, left at the kitchen entrance before 07:00.</p>
+  <p><a href="#components.card">Change standing order</a></p>
+</article>

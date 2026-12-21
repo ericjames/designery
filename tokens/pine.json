@@ -1,0 +1,90 @@
+{
+  "name": "Pine",
+  "version": "0.1.0",
+  "description": "A dark system for tools people keep open all day. Deep green surfaces, rounded controls, quiet lines and one sky-blue marker.",
+  "tokens": {
+    "color": {
+      "$type": "color",
+      "surface":   { "$value": "#14261F", "$description": "Page and card background" },
+      "sunken":    { "$value": "#0D1B16", "$description": "Code and disabled controls" },
+      "ink":       { "$value": "#EAF1E8", "$description": "Text and strong lines" },
+      "muted":     { "$value": "#A3B8AC", "$description": "Secondary text" },
+      "line":      { "$value": "#35503F", "$description": "Hairlines only" },
+      "action":    { "$value": "#CDEBC5", "$description": "Primary button fill" },
+      "on-action": { "$value": "#14261F", "$description": "Text on action" },
+      "accent":    { "$value": "#8CCBF2", "$description": "Marks the one thing to notice. A fill, never text" },
+      "on-accent": { "$value": "#0D1B16", "$description": "Text on accent" },
+      "danger":    { "$value": "#FFA08F", "$description": "Errors and blocked items" },
+      "ok":        { "$value": "#86D79B", "$description": "Finished items" }
+    },
+    "font": {
+      "$type": "fontFamily",
+      "sans": { "$value": ["Avenir Next", "Avenir", "Segoe UI", "sans-serif"] }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400 },
+      "bold":    { "$value": 600 }
+    },
+    "text": {
+      "$type": "typography",
+      "display":  { "$value": { "fontFamily": "{font.sans}", "fontSize": "64px", "lineHeight": "68px", "fontWeight": "{weight.bold}", "letterSpacing": "-0.025em" }, "$description": "Covers and landing pages" },
+      "headline": { "$value": { "fontFamily": "{font.sans}", "fontSize": "36px", "lineHeight": "44px", "fontWeight": "{weight.bold}", "letterSpacing": "-0.015em" }, "$description": "Page name, once per page" },
+      "title":    { "$value": { "fontFamily": "{font.sans}", "fontSize": "22px", "lineHeight": "28px", "fontWeight": "{weight.bold}", "letterSpacing": "-0.005em" }, "$description": "Sections and cards" },
+      "lead":     { "$value": { "fontFamily": "{font.sans}", "fontSize": "19px", "lineHeight": "28px", "fontWeight": "{weight.regular}", "letterSpacing": "0em" }, "$description": "One opening paragraph" },
+      "body":     { "$value": { "fontFamily": "{font.sans}", "fontSize": "16px", "lineHeight": "24px", "fontWeight": "{weight.regular}", "letterSpacing": "0em" }, "$description": "Everything else" },
+      "small":    { "$value": { "fontFamily": "{font.sans}", "fontSize": "14px", "lineHeight": "20px", "fontWeight": "{weight.regular}", "letterSpacing": "0em" }, "$description": "Labels, table heads, hints" }
+    },
+    "line": {
+      "$type": "border",
+      "hair": { "$value": { "width": "1px", "style": "solid", "color": "{color.line}" }, "$description": "Between rows of the same kind" },
+      "edge": { "$value": { "width": "1px", "style": "solid", "color": "{color.muted}" }, "$description": "Around controls and cards" },
+      "rule": { "$value": { "width": "1px", "style": "solid", "color": "{color.ink}" }, "$description": "Above a section or table" },
+      "bar":  { "$value": { "width": "2px", "style": "solid", "color": "{color.ink}" }, "$description": "Above the page name, once per page" }
+    },
+    "spacing": {
+      "$type": "dimension",
+      "1":  { "$value": "4px" },
+      "2":  { "$value": "8px" },
+      "3":  { "$value": "12px" },
+      "4":  { "$value": "16px" },
+      "6":  { "$value": "24px" },
+      "8":  { "$value": "32px" },
+      "12": { "$value": "48px" },
+      "16": { "$value": "64px" },
+      "24": { "$value": "96px" }
+    },
+    "radius": {
+      "$type": "dimension",
+      "control": { "$value": "10px", "$description": "Buttons, inputs, tags" },
+      "surface": { "$value": "16px", "$description": "Cards and panels" }
+    },
+    "container": {
+      "$type": "dimension",
+      "page":    { "$value": "1120px" },
+      "measure": { "$value": "600px" }
+    },
+    "breakpoint": {
+      "$type": "dimension",
+      "md": { "$value": "768px" }
+    }
+  },
+  "contrast": [
+    ["ink", "surface"],
+    ["ink", "sunken"],
+    ["muted", "surface"],
+    ["muted", "sunken"],
+    ["danger", "surface"],
+    ["ok", "surface"],
+    ["on-action", "action"],
+    ["on-accent", "accent"]
+  ],
+  "rules": [
+    { "id": "one-primary",   "rule": "Use one primary button per view. Every other button is secondary." },
+    { "id": "one-accent",    "rule": "Use the accent on one thing per view, always as a fill behind text." },
+    { "id": "depth-by-tone", "rule": "Show depth with the sunken surface and lines. No shadows, glows or gradients." },
+    { "id": "two-weights",   "rule": "Use regular and bold only. Show hierarchy with size, not extra weights." },
+    { "id": "align-left",    "rule": "Align text left and numbers right. Never center a paragraph." },
+    { "id": "label-fields",  "rule": "Every field has a visible label. A placeholder is not a label." }
+  ]
+}

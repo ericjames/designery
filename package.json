@@ -1,0 +1,19 @@
+{
+  "name": "designery",
+  "version": "0.1.0",
+  "description": "Design systems that AI coding agents have to follow",
+  "keywords": ["design-system", "design-tokens", "ai-agents", "claude-code", "codex", "tailwindcss", "linter"],
+  "homepage": "https://github.com/ericjames/designery#readme",
+  "bugs": "https://github.com/ericjames/designery/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/ericjames/designery.git" },
+  "license": "MIT",
+  "author": "Eric James",
+  "type": "module",
+  "bin": { "designery": "designery.mjs" },
+  "scripts": {
+    "build": "node designery.mjs build",
+    "edit": "node designery.mjs edit",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20.11" }
+}
